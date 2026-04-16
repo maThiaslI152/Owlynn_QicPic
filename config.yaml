@@ -2,6 +2,7 @@ database:
   path: database/catalog.db
 
 indexing:
+  session_mode: exif_first
   session_gap_hours_with_location: 6
   session_gap_hours_fallback: 3
   location_jump_km: 30

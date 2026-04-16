@@ -47,6 +47,19 @@ Owlynn_QicPic/
 
 ## Setup
 
+### One-click scripts (recommended)
+
+```bash
+./setup.sh
+./start.sh
+```
+
+Podman mode:
+
+```bash
+./start.sh podman
+```
+
 ### 1) Native macOS environment (recommended for workers)
 
 ```bash
