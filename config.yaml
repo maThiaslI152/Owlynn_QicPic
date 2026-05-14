@@ -8,6 +8,7 @@ indexing:
   location_jump_km: 30
   hash_mode: full_sha256
   hash_chunk_bytes: 1048576
+  tz_transition_tolerance_hours: 2
   allowed_extensions:
     - .jpg
     - .jpeg
@@ -15,6 +16,25 @@ indexing:
     - .heic
     - .tif
     - .tiff
+    - .mp4
+    - .mov
+face:
+  # Cosine distance on L2-normalized InsightFace embeddings; ~0.35–0.45 often separates identities.
+  dbscan_eps: 0.42
+  dbscan_eps_max: 0.85
+  dbscan_min_samples: 2
+
+quality:
+  blur_threshold: 100.0
+  aesthetic_model_path: models/nima_mobilenet.onnx
+
+quick_pick:
+  max_per_cluster: 3
+  target_total: null
+  balance_strategy: proportional
+  min_time_gap_seconds: 60
+  diversity_threshold: 0.3
+  highlight_multiplier: 2.0
 
 timezone:
   default: Asia/Bangkok

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qicpic"
+version = "0.1.0"
+description = "QicPic - AI-powered photo curation pipeline"
+requires-python = ">=3.11"
+
+[project.scripts]
+qicpic = "cli:main"
+
+[tool.setuptools]
+py-modules = ["cli", "app"]
+
+[tool.setuptools.packages.find]
+include = ["core*"]
